@@ -1,0 +1,6 @@
+{
+  "name": "Milagros Spanish Academy",
+  "description": "Official institutional portal for Milagros Spanish Academy (formerly Casa De Español) at Shamsul Islam Academy, Kuttikkattoor, Kozhikode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
