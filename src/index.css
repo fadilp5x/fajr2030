@@ -28,14 +28,14 @@
 
 /* Soft radial mask for seamless studio cutout blending on deep blue curtain */
 .cutout-blue-mask {
-  -webkit-mask-image: radial-gradient(ellipse 54% 58% at 50% 50%, black 42%, transparent 92%);
-  mask-image: radial-gradient(ellipse 54% 58% at 50% 50%, black 42%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse 56% 56% at 50% 50%, black 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse 56% 56% at 50% 50%, black 70%, transparent 100%);
 }
 
 /* Softer mask for rounded 3D AI robot floating on deep blue curtain */
 .robot-blue-mask {
-  -webkit-mask-image: radial-gradient(ellipse 56% 58% at 50% 50%, black 46%, transparent 92%);
-  mask-image: radial-gradient(ellipse 56% 58% at 50% 50%, black 46%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse 56% 56% at 50% 50%, black 66%, transparent 99%);
+  mask-image: radial-gradient(ellipse 56% 56% at 50% 50%, black 66%, transparent 99%);
 }
 
 /* Feather outer white JPEG boundary when blending over a soft golden/blue aura */

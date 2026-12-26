@@ -1,0 +1,28 @@
+{
+  "name": "ഫജ്ർ 2030 — കുറ്റിക്കാട്ടൂർ മുസ്ലിം ഓർഫനേജ്",
+  "short_name": "Fajr 2030",
+  "description": "എ.ഐ (AI) & വി.ആർ (VR) അധിഷ്ഠിത വിദ്യാഭ്യാസ-വ്യക്തിത്വ വികസന രൂപരേഖ • കുറ്റിക്കാട്ടൂർ മുസ്ലിം യത്തീംഖാന വാർഷികം 2026.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#023285",
+  "theme_color": "#0047CC",
+  "lang": "ml",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
